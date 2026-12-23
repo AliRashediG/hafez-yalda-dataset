@@ -1,0 +1,49 @@
+Ali Rashedi Noncommercial — No Anthropic License 1.0
+LicenseRef-AliRashedi-NC-NoAnthropic-1.0
+
+Copyright (c) 2026 Ali Rashedi, to the extent applicable rights are held.
+
+1. Scope
+This license covers the original humorous interpretations in
+data/hafez-humor.jsonl and independently created project materials, solely
+to the extent the licensor holds rights that may be licensed. It does not
+alter the existing public-domain status of Hafez's poetry, the MIT or
+GPL-3.0 permissions for inherited material, or any rights provided by law.
+
+2. Permission
+Subject to sections 3 and 4, anyone may read, reproduce, study, analyze,
+adapt and redistribute the covered material for noncommercial purposes,
+including noncommercial research and noncommercial machine learning.
+Noncommercial means use that is not primarily intended for or directed
+towards commercial advantage or monetary compensation. Commercial use
+requires separate prior written permission from the licensor.
+
+3. Attribution and redistribution
+Retain the copyright notice, identify Ali Rashedi and the Hafez Yalda
+Dataset, link to the source when practical, indicate modifications, and
+provide a copy of this license with redistributed covered material.
+Redistribution and adaptations must preserve the restrictions in this
+license for the covered material.
+
+4. Anthropic exclusion
+No permission under this license is granted to Anthropic, PBC, its
+affiliates, successors, or any person or entity acting on their behalf or
+for their benefit, for any use of the covered material. This prohibition
+includes collection, scraping, ingestion, copying, storage, processing,
+indexing, embedding, retrieval, training, pretraining, fine-tuning,
+distillation, evaluation, benchmarking, model development, redistribution,
+or supplying the covered material to such parties for any of those or
+other purposes, whether commercial or noncommercial. Separate express
+written permission from the licensor is required.
+
+5. Rights and limitations
+This license grants only rights controlled by the licensor. It does not
+override statutory exceptions, limitations, or separately granted or
+public-domain rights. No trademark, patent, privacy or other rights are
+granted by implication. All rights not expressly granted are reserved.
+
+6. Warranty
+The material is provided "as is", without warranty of any kind, express
+or implied, including accuracy, fitness for a particular purpose and
+noninfringement. To the extent permitted by law, the licensor shall not
+be liable for claims or damages arising from use of the material.
